@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d12">
+<title>BullBooks — Books for Investors &amp; Traders</title>
+<meta name="description" content="BullBooks: curated books on investing, trading, stocks, and finance. Learn the markets, one book at a time.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#" aria-label="BullBooks home"><span class="brand-mark">B</span><span>Bull<span>Books</span></span></a>
+  <nav><a href="#library">Library</a><a href="#about">About</a></nav>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle theme">◐</button>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow"><span></span> CURATED MARKET KNOWLEDGE</div>
+  <h1>Read smarter.<br><em>Trade sharper.</em></h1>
+  <p class="lead">Curated books on investing, trading, and the markets. Every title is hand-picked for people who want useful ideas instead of noise.</p>
+  <div class="actions"><a class="primary" href="#library">Browse the library <span>→</span></a><a class="secondary" href="#about">Why BullBooks</a></div>
+  <div class="ticker" aria-hidden="true"><div><b>INVESTING</b><span>•</span><b>TRADING</b><span>•</span><b>MARKETS</b><span>•</span><b>FINANCE</b><span>•</span><b>INVESTING</b><span>•</span><b>TRADING</b></div></div>
+</section>
+<section class="library" id="library">
+  <div class="section-head"><div><div class="eyebrow">THE LIBRARY</div><h2>Learn the markets, one book at a time.</h2></div><div class="search"><span>⌕</span><input id="search" type="search" placeholder="Search topics..." autocomplete="off"></div></div>
+  <div class="filters" id="filters"><button class="active" data-filter="all">All</button><button data-filter="investing">Investing</button><button data-filter="trading">Trading</button><button data-filter="markets">Markets</button><button data-filter="finance">Finance</button></div>
+  <div class="cards" id="cards">
+    <article class="book" data-tags="investing markets"><div class="number">01</div><div class="icon">↗</div><div><span class="tag">INVESTING</span><h3>Build a stronger market foundation.</h3><p>Start with durable ideas about markets, risk, and long-term decision-making.</p></div></article>
+    <article class="book" data-tags="trading markets"><div class="number">02</div><div class="icon">◒</div><div><span class="tag">TRADING</span><h3>Think in probabilities, not predictions.</h3><p>Explore the mindset and process behind disciplined trading decisions.</p></div></article>
+    <article class="book" data-tags="finance"><div class="number">03</div><div class="icon">$</div><div><span class="tag">FINANCE</span><h3>Make financial concepts easier to understand.</h3><p>Useful reading for turning complicated market language into practical knowledge.</p></div></article>
+    <article class="book" data-tags="markets investing"><div class="number">04</div><div class="icon">▱</div><div><span class="tag">MARKETS</span><h3>See the bigger picture.</h3><p>Go beyond individual prices and learn how the pieces of a market connect.</p></div></article>
+  </div>
+  <p class="empty" id="empty" hidden>No books match that search.</p>
+</section>
+<section class="statement" id="about"><div class="eyebrow">THE BULLBOOKS STANDARD</div><blockquote>“No fluff, no get-rich-quick junk — just books that actually move the needle.”</blockquote><p>We keep the collection focused. The goal is simple: useful books, clear ideas, and a better way to spend your time learning the markets.</p></section>
+<section class="features"><div><span>01</span><h3>Hand-picked</h3><p>Every title is selected for practical value.</p></div><div><span>02</span><h3>No hype</h3><p>Skip shortcuts and focus on real market knowledge.</p></div><div><span>03</span><h3>Always evolving</h3><p>New picks are added every month.</p></div></section>
+</main>
+<footer><div class="brand"><span class="brand-mark">B</span><span>Bull<span>Books</span></span></div><p>© 2026 BullBooks</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
